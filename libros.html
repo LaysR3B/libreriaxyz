@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Universidad Tecnológica XYZ</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="main-container">
+
+        <header class="top-nav">
+            <div class="nav-left">
+                <i class="fas fa-bars menu-toggle"></i>
+                <span class="logo-text">Universidad Tecnologica XYZ</span>
+            </div>
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Buscar Libros, Títulos, Editor o palabras clave">
+            </div>
+            <a href="dashboard.html" class="volver-inicio">
+                <i class="fas fa-arrow-left"></i> Volver al Inicio
+            </a>
+        </header>
+
+        <div class="content-wrapper">
+            
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <span class="categoria-titulo">Categorías</span>
+                    <i class="fas fa-filter"></i>
+                </div>
+                
+                <nav class="sidebar-nav">
+                    <a href="libros.html" class="nav-item">
+                        <i class="fas fa-book-reader"></i> Libros
+                    </a>
+                    <a href="usuarios.html" class="nav-item">
+                        <i class="fas fa-user-friends"></i> Usuarios
+                    </a>
+                    <a href="prestamos.html" class="nav-item">
+                        <i class="fas fa-handshake"></i> Préstamos
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-chart-bar"></i> Reportes
+                    </a>
+                </nav>
+
+                <a href="index.html" class="nav-item logout">
+                    <i class="fas fa-arrow-left"></i> Cerrar Sesión
+                </a>
+            </aside>
+
+            <main class="main-content">
+                
+                <div class="controls-row">
+                    <div class="input-group search-input-group">
+                        <span class="input-group-text"><i class="fas fa-search"></i></span>
+                        <input type="text" class="form-control" placeholder="Buscar Libro">
+                    </div>
+                    
+                    <div class="actions-group">
+                        <button class="btn btn-success btn-lg action-btn">Editar</button>
+                        <button class="btn btn-danger btn-lg action-btn">Eliminar</button>
+                        <button class="btn btn-primary btn-lg action-btn">Agregar</button>
+                    </div>
+                </div>
+                
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover mt-4">
+                        <thead class="table-dark table-header-custom">
+                            <tr>
+                                <th>Código</th>
+                                <th>Título</th>
+                                <th>Autor</th>
+                                <th>Categoría</th>
+                                <th>Ejemplares</th>
+                                <th>Área (Estante)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>00001</td><td>La corrupcion en el Peru</td><td>Autor1</td><td>Politica</td><td>10</td><td>Pasillo 6</td></tr>
+                            <tr><td>00002</td><td>Cultura General</td><td>Autor2</td><td>General</td><td>20</td><td>Pasillo 10</td></tr>
+                            <tr><td>00003</td><td>Biologia desde Cero</td><td>Autor3</td><td>Biologia</td><td>30</td><td>Pasillo 19</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </main>
+        </div>
+    </div>
+</body>
+</html>
